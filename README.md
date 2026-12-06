@@ -1,21 +1,42 @@
-## HI 👋
-
-I'm Uvindu, 2nd-year undergraduate Software Engineer.
-Give my GitHub a follow!
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=uvindusl&label=Stalkers&color=2ec27e&style=for-the-badge" alt="uvindusl" /> </p>
 
-### About me:
+<h4>
+    
+```golang
+// writen in golang because i <3 golang
 
-- I'm living in Colombo Sri Lanka
-- I studying Software Enginnering at NIBM.
-- Im trying to build some my own web and software application now. 
-- finally, I know Python, Java, C#, C, JavaScript, HTML, CSS, React, SQL.
+package main
 
-### Fun facts:
-- Most of the time im playing Games. -.-
-- Sleep is my hobby.
+type User struct {
+	FirstName   string
+	LastName    string
+	Age         int
+	Nationality string
+}
 
-### checkthis heart:
+func NewUser() *User {
+	return &User{
+		FirstName:   "Uvindu",
+		LastName:    "Weerasooriya",
+		Age:         20,
+		Nationality: "Sri Lankan",
+	}
+}
 
-![Heart](https://github.com/user-attachments/assets/2586e363-b64f-479b-a5a4-3304899f5b51)
+func (u *User) ShortBio() string {
+	return "Hey, I just like to make some little projects to study for study. Software Dev..."
+}
+
+func (u *User) Languages() []string {
+	return []string{Python", "Java", "TypeScript", "HTML", "CSS"}
+}
+
+func (u *User) Tools() []string {
+	return []string{"FastAPI", "React", "Spring Boot", "Docker", "Git"}
+}
+
+func (u *User) WorkingIn() string {
+	return "Unemployed :("
+}
+```
+</h4>
