@@ -22,11 +22,11 @@ func NewUser() *User {
 }
 
 func (u *User) ShortBio() string {
-	return "Hey, I just like to make some little projects to study for study. Software Dev..."
+	return "Hey, I just like to make some little projects for study. Software Dev..."
 }
 
 func (u *User) Languages() []string {
-	return []string{Python", "Java", "TypeScript", "HTML", "CSS"}
+	return []string{"Python", "Java", "TypeScript", "HTML", "CSS"}
 }
 
 func (u *User) Tools() []string {
